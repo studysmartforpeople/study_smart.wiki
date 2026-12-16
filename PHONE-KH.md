@@ -24,3 +24,21 @@ Database: MongoDB តាមរយៈ Mongoose
 ការទូទាត់: Bakong KHQR និង COD
 អ៊ីមែល: Gmail API ឬ SMTP សម្រាប់ OTP
 រចនាសម្ព័ន្ធ Project
+backend/
+  config/        ការកំណត់ Database
+  controllers/   តក្កវិជ្ជា API
+  middleware/    Middleware សម្រាប់ API
+  models/        MongoDB models
+  routes/        API routes
+  utils/         Utilities ដូចជា Bakong និង email
+  server.js      ចំណុចចាប់ផ្ដើម Backend
+
+frontend/
+  public/        រូបភាព និង static assets
+  src/
+    components/  UI components
+    context/     State និង context របស់ហាង
+    pages/       ទំព័រហាង និង Admin
+    routes/      ការកំណត់ routes
+    services/    ការហៅទៅ Backend API
+  vite.config.js ការកំណត់ Vite
